@@ -1,0 +1,23 @@
+# APLICACIÓN
+spring.application.name=forohub
+server.port=8080
+
+# POSTGRESQL - Configuración de ejemplo
+spring.datasource.url=jdbc:postgresql://localhost:5432/forohub
+spring.datasource.username=TU_USUARIO
+spring.datasource.password=TU_PASSWORD
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# JPA
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.properties.hibernate.format_sql=true
+
+# JWT
+api.security.token.secret=${JWT_SECRET:mi-clave-secreta-ejemplo-2026}
+
+# Instrucciones:
+# 1. Copia este archivo como 'application.properties'
+# 2. Reemplaza TU_USUARIO y TU_PASSWORD con tus credenciales
+# 3. En producción, usa variables de entorno para mayor seguridad
